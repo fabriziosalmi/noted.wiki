@@ -1,0 +1,1 @@
+Noted · [Download](https://github.com/fabriziosalmi/noted/releases/latest) · [Documentation](https://fabriziosalmi.github.io/noted/) · [Issues](https://github.com/fabriziosalmi/noted/issues) · MIT · Local-first: your notes are files on your disk
