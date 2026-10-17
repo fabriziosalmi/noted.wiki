@@ -1,6 +1,6 @@
 # Noted Wiki
 
-A local-first desktop notes app: Markdown and HTML, wikilinks and backlinks, full-text search, Git integration, an MCP server, and AI from six providers. Your notes are files on your disk, there is no account and no telemetry.
+A local-first desktop notes app: Markdown and HTML, wikilinks and backlinks, full-text search, Git integration, an MCP server, and AI from the provider you choose, in the cloud or on your own computer. Your notes are files on your disk, there is no account and no telemetry.
 
 The [documentation site](https://fabriziosalmi.github.io/noted/) is the reference: installation, the editor, organising notes, search, Git, AI, export, settings, keyboard shortcuts, the MCP server and agent workflows. This wiki covers three things that sit across those pages.
 
@@ -8,7 +8,7 @@ The [documentation site](https://fabriziosalmi.github.io/noted/) is the referenc
 
 - **[What leaves your machine](What-Leaves-Your-Machine)**: local-first is true, and it has exactly three exceptions. Worth knowing which, and how to have none
 - **[Letting an agent into your notes](Agents-And-MCP)**: the MCP server gives a client read **and write** access to your vault, including a delete that does not go through the trash
-- **[What is being built](Roadmap)**: the two epics in flight, read from the issue tracker
+- **[What is being built](Roadmap)**: what is done and what is open, read from the issue tracker
 - **[FAQ](FAQ)**
 
 ## Reference

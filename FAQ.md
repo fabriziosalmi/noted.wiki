@@ -6,7 +6,7 @@ As files on your disk, in Markdown or HTML. There is no database to export from 
 
 ### Does anything get sent anywhere?
 
-Only three things, all opt-in: a cloud AI provider if you choose one, a Git push if you configure a remote, and an update check on launch that downloads nothing without your approval. No telemetry. See [What leaves your machine](What-Leaves-Your-Machine).
+Only three things, all opt-in: a cloud AI provider if you choose one; Git and GitHub if you set them up (a push, a pull request, a gist); and a web page you ask to make a note from. Separately, an update check on launch asks GitHub whether a newer release exists and downloads nothing without your approval. No telemetry. See [What leaves your machine](What-Leaves-Your-Machine).
 
 ### Can I use AI without sending my notes to anyone?
 
@@ -26,7 +26,7 @@ Noted works on a folder of files, so yes in principle. A Notion export is a diff
 
 ### Does it have databases, like Notion?
 
-Not yet. The Views epic (#18 to #27) is building exactly that on top of frontmatter: a field index, schema inference, table and board views, filter and sort, and inline editing that writes back. It is worth knowing where it is if you are comparing tools today.
+Yes, as views over frontmatter: tables and boards, filtered and sorted, with cells you edit that write back to the note. They work on plain Markdown files, so the notes stay readable outside Noted. See [Views](https://fabriziosalmi.github.io/noted/guide/views).
 
 ### What can an MCP client do to my notes?
 
@@ -42,7 +42,7 @@ Not by default. The local SSE server rejects non-local Host and Origin requests,
 
 ### Which keyboard shortcut opens the switcher?
 
-`⌘P` for quick open. The full list is in the [keyboard shortcuts reference](https://fabriziosalmi.github.io/noted/reference/keyboard-shortcuts).
+`⌘K` opens Quick Open (`⌘P` prints). With text selected in a note, `⌘K` links it instead. The full list is in the [keyboard shortcuts reference](https://fabriziosalmi.github.io/noted/reference/keyboard-shortcuts).
 
 ### Can I export?
 
